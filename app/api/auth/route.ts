@@ -5,7 +5,7 @@ export async function POST(request: Request) {
     try {
         const { username, password } = await request.json();
 
-        if (username === "SnaveCloud" && password === "Chaskitalinda2030") {
+        if (username === "AgentesSnave" && password === "Chaskitalinda2030") {
             const cookieStore = await cookies();
             cookieStore.set("auth_token", "valid_session", {
                 httpOnly: true,
